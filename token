@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Callback</title></head>
+<body>
+<h2>Token recebido!</h2>
+<div id="token"></div>
+<script>
+const hash = window.location.hash.substring(1);
+const params = new URLSearchParams(hash);
+const token = params.get('access_token');
+document.getElementById('token').innerHTML = token;
+</script>
+</body>
+</html>
